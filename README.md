@@ -1,5 +1,4 @@
-# RTL-Design-of-UART-TX-RX-using-Verilog
-This repository contains the RTL design and implementation of a Universal Asynchronous Receiver Transmitter (UART) using Verilog HDL. The design includes both transmitter (TX) and receiver (RX) modules, enabling full-duplex serial communication.
+
 # 📡 UART Transmitter and Receiver (TX/RX) Design in Verilog
 
 The design includes both **Transmitter (TX)** and **Receiver (RX)** modules, enabling **full-duplex communication**. A configurable **baud rate generator** is also implemented to support different communication speeds.
